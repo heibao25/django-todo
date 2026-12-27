@@ -8,7 +8,7 @@
 
 開發過程的筆記請見 [Django 學習日誌](docs/django-learning-notes.md)。
 
-## II. 使用技術
+## II. 技術與工具
 
 * Python 3
 * Django 5.2：網站框架。
